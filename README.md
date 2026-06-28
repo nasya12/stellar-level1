@@ -1,5 +1,7 @@
 # Stellar Pay — White Belt dApp
 
+**Live Demo → [stellar-level1.vercel.app](https://stellar-level1.vercel.app)**
+
 A beginner-friendly Stellar payment dApp that lets you connect your Freighter wallet
 and send XLM on the **Stellar Testnet** in seconds.
 
